@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "build": 1,
+  "apk_url": "https://github.com/time-store-2/boutiko/releases/latest/download/boutiko.apk",
+  "apk_size_mb": 39,
+  "notes": [
+    "Première version de Boutiko"
+  ]
+}
