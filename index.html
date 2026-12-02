@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Boutiko : la caisse et le stock de votre boutique, dans votre téléphone</title>
+  <meta name="description" content="Boutiko gère vos ventes, votre stock, les crédits de vos clients et votre bénéfice. 100 % hors ligne. Essai gratuit 14 jours, puis 5000 FCFA par mois.">
+  <meta name="theme-color" content="#E8944A">
+  <link rel="icon" href="img/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Aperçu quand le lien est partagé sur Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Boutiko : votre boutique dans votre poche">
+  <meta property="og:description" content="Ventes, stock, crédits clients et bénéfice du jour, même sans internet. Essai gratuit 14 jours.">
+  <meta property="og:image" content="https://time-store-2.github.io/boutiko/img/og.png">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Boutiko, accueil">
+      <img src="img/icon-192.png" alt="" width="36" height="36">
+      <span>Boutiko</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#fonctions">Fonctions</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn-sm btn-dark" href="#telecharger">Essai gratuit</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy reveal">
+      <p class="pill"><span class="dot"></span> Fonctionne sans internet</p>
+      <h1>Votre boutique,<br><span class="hl">dans votre poche.</span></h1>
+      <p class="lead">
+        Ventes, stock, crédits des clients et bénéfice du jour : Boutiko fait les comptes
+        à votre place, sur votre téléphone Android. Fini le cahier, fini les oublis.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-lg btn-primary" href="#telecharger">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg>
+          Essayer 14 jours gratuits
+        </a>
+        <a class="btn btn-lg btn-ghost" href="#fonctions">Voir ce qu'elle fait</a>
+      </div>
+      <ul class="hero-proof">
+        <li><b>0 FCFA</b> pendant 14 jours</li>
+        <li><b>Sans carte</b> ni inscription en ligne</li>
+        <li><b>Android</b> 7 et plus</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="phone phone-back"><img src="img/screen-cart.png" alt="" loading="lazy"></div>
+      <div class="phone phone-front"><img src="img/screen-dashboard.png" alt=""></div>
+      <div class="chip chip-a"><span class="chip-ic ok">↑</span><div><small>Bénéfice du jour</small><b>calculé tout seul</b></div></div>
+      <div class="chip chip-b"><span class="chip-ic warn">!</span><div><small>Stock bas</small><b>vous êtes prévenu</b></div></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-label="Pour quels commerces">
+    <div class="marquee-track">
+      <span>Alimentation générale</span><span>Boutique de pagnes</span><span>Cosmétiques</span><span>Quincaillerie</span><span>Téléphones &amp; accessoires</span><span>Buvette</span><span>Friperie</span><span>Librairie</span><span>Mini-market</span><span>Vente en gros</span>
+      <span aria-hidden="true">Alimentation générale</span><span aria-hidden="true">Boutique de pagnes</span><span aria-hidden="true">Cosmétiques</span><span aria-hidden="true">Quincaillerie</span><span aria-hidden="true">Téléphones &amp; accessoires</span><span aria-hidden="true">Buvette</span><span aria-hidden="true">Friperie</span><span aria-hidden="true">Librairie</span><span aria-hidden="true">Mini-market</span><span aria-hidden="true">Vente en gros</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PROBLÈME ============================ -->
+<section class="pain">
+  <div class="wrap">
+    <h2 class="reveal">Vous vendez toute la journée.<br><span class="muted">Mais à la fin du mois, où est passé l'argent ?</span></h2>
+    <div class="pain-grid">
+      <div class="pain-card reveal"><span class="emoji">📓</span><p>Le cahier se perd, se mouille, et personne ne sait relire les chiffres.</p></div>
+      <div class="pain-card reveal"><span class="emoji">🤝</span><p>« Je paie demain. » Trois semaines plus tard, vous ne savez plus qui vous doit combien.</p></div>
+      <div class="pain-card reveal"><span class="emoji">📦</span><p>Un produit finit en rupture le jour du marché, un autre se périme au fond du magasin.</p></div>
+    </div>
+    <p class="pain-answer reveal">Boutiko règle ces trois problèmes en <b>quelques secondes par vente</b>.</p>
+  </div>
+</section>
+
+<!-- ============================ FONCTIONS ============================ -->
+<section class="features" id="fonctions">
+  <div class="wrap">
+    <p class="eyebrow reveal">Tout ce qu'il faut, rien de compliqué</p>
+    <h2 class="reveal">Une caisse, un magasin et un carnet de crédits.<br>Dans une seule app.</h2>
+
+    <div class="bento">
+      <article class="card card-xl reveal">
+        <div class="card-text">
+          <h3>Vendre en 3 touches</h3>
+          <p>Touchez les produits, choisissez Espèces, Mobile Money ou Crédit, validez. Le stock baisse et la recette du jour monte, tout seul.</p>
+          <ul class="ticks">
+            <li>Reçu partagé par WhatsApp ou en PDF</li>
+            <li>Remise et acompte possibles</li>
+            <li>Historique de chaque vente</li>
+          </ul>
+        </div>
+        <div class="card-shot"><img src="img/screen-sale.png" alt="Écran de vente de Boutiko" loading="lazy"></div>
+      </article>
+
+      <article class="card reveal">
+        <span class="ic">💳</span>
+        <h3>Crédits clients sous contrôle</h3>
+        <p>Chaque client a sa fiche : ce qu'il a pris, ce qu'il a remboursé, ce qu'il doit encore. Plus de dispute.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="ic">📦</span>
+        <h3>Stock et péremption</h3>
+        <p>Alertes de stock bas et de produits qui expirent bientôt. Les entrées de marchandise sont suivies par lot.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="ic">📈</span>
+        <h3>Votre vrai bénéfice</h3>
+        <p>Ventes moins coût d'achat moins dépenses. Par jour, par semaine, par mois, avec rapports PDF.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="ic">🚚</span>
+        <h3>Achats et fournisseurs</h3>
+        <p>Notez ce que vous achetez et chez qui. Le prix de revient se met à jour.</p>
+      </article>
+
+      <article class="card card-wide card-dark reveal">
+        <div class="card-text">
+          <span class="ic">📴</span>
+          <h3>100 % hors ligne. Vos chiffres restent chez vous.</h3>
+          <p>Pas besoin de forfait pour vendre. Vos données ne partent sur aucun serveur : elles sont dans votre téléphone, et vous en gardez une copie avec la sauvegarde en un geste.</p>
+        </div>
+        <div class="offline-badges">
+          <span>Sans compte en ligne</span><span>Sans publicité</span><span>Sauvegarde sur WhatsApp, Drive ou clé USB</span>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <span class="ic">🏪</span>
+        <h3>Plusieurs boutiques</h3>
+        <p>Gérez deux points de vente ou plus depuis le même téléphone, chacun avec ses chiffres.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="ic">💱</span>
+        <h3>Votre monnaie</h3>
+        <p>FCFA, naira, cedi, franc guinéen, dirham, euro, dollar… choisis à la création de la boutique.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CAPTURES ============================ -->
+<section class="gallery">
+  <div class="wrap">
+    <p class="eyebrow reveal">Aperçu</p>
+    <h2 class="reveal">Simple à prendre en main, dès le premier jour.</h2>
+  </div>
+  <div class="shots" tabindex="0" aria-label="Captures d'écran de l'application">
+    <figure class="reveal"><div class="phone"><img src="img/screen-dashboard.png" alt="Tableau de bord" loading="lazy"></div><figcaption>Tableau de bord du jour</figcaption></figure>
+    <figure class="reveal"><div class="phone"><img src="img/screen-products.png" alt="Liste des produits" loading="lazy"></div><figcaption>Produits et stock</figcaption></figure>
+    <figure class="reveal"><div class="phone"><img src="img/screen-cart.png" alt="Panier" loading="lazy"></div><figcaption>Encaisser une vente</figcaption></figure>
+    <figure class="reveal"><div class="phone"><img src="img/screen-debts.png" alt="Crédits clients" loading="lazy"></div><figcaption>Qui vous doit quoi</figcaption></figure>
+    <figure class="reveal"><div class="phone"><img src="img/screen-reports.png" alt="Rapports" loading="lazy"></div><figcaption>Rapports et bénéfice</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============================ COMMENT ÇA MARCHE ============================ -->
+<section class="steps">
+  <div class="wrap">
+    <p class="eyebrow reveal">Démarrer</p>
+    <h2 class="reveal">Prêt en 5 minutes.</h2>
+    <ol class="step-list">
+      <li class="reveal"><span class="num">1</span><h3>Téléchargez</h3><p>Installez Boutiko sur votre téléphone Android depuis ce site.</p></li>
+      <li class="reveal"><span class="num">2</span><h3>Essayez 14 jours</h3><p>Créez votre boutique, ajoutez vos produits et vendez. Tout est ouvert, gratuitement.</p></li>
+      <li class="reveal"><span class="num">3</span><h3>Activez votre clé</h3><p>Payez par Mobile Money ou carte. Vous recevez une clé : collez-la dans l'app, c'est fait.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ TARIFS ============================ -->
+<section class="pricing" id="tarifs">
+  <div class="wrap">
+    <p class="eyebrow reveal">Tarifs</p>
+    <h2 class="reveal">Moins cher qu'un sac de riz.<br><span class="muted">Et il vous fait gagner bien plus.</span></h2>
+
+    <div class="plans">
+      <div class="plan reveal">
+        <h3>1 mois</h3>
+        <p class="price"><b>5 000</b> <span>FCFA</span></p>
+        <p class="per">soit environ 165 FCFA par jour</p>
+        <ul class="ticks">
+          <li>Toutes les fonctions</li>
+          <li>Boutiques illimitées</li>
+          <li>Aide sur WhatsApp</li>
+        </ul>
+        <a class="btn btn-block btn-ghost js-buy" data-plan="month" href="#telecharger">Choisir 1 mois</a>
+      </div>
+
+      <div class="plan plan-hot reveal">
+        <span class="ribbon">Le plus choisi</span>
+        <h3>3 mois</h3>
+        <p class="price"><b>13 500</b> <span>FCFA</span></p>
+        <p class="per"><s>15 000</s> · vous économisez 1 500 FCFA</p>
+        <ul class="ticks">
+          <li>Toutes les fonctions</li>
+          <li>Boutiques illimitées</li>
+          <li>Aide sur WhatsApp</li>
+        </ul>
+        <a class="btn btn-block btn-primary js-buy" data-plan="quarter" href="#telecharger">Choisir 3 mois</a>
+      </div>
+
+      <div class="plan reveal">
+        <h3>12 mois</h3>
+        <p class="price"><b>45 000</b> <span>FCFA</span></p>
+        <p class="per"><s>60 000</s> · 3 mois offerts</p>
+        <ul class="ticks">
+          <li>Toutes les fonctions</li>
+          <li>Boutiques illimitées</li>
+          <li>Aide prioritaire</li>
+        </ul>
+        <a class="btn btn-block btn-ghost js-buy" data-plan="year" href="#telecharger">Choisir 12 mois</a>
+      </div>
+    </div>
+    <p class="fine reveal">Paiement sécurisé par Mobile Money ou carte bancaire. Pas de prélèvement automatique : vous renouvelez quand vous voulez, et les jours restants ne sont jamais perdus.</p>
+  </div>
+</section>
+
+<!-- ============================ TÉLÉCHARGER ============================ -->
+<section class="download" id="telecharger">
+  <div class="wrap download-in">
+    <div class="reveal">
+      <h2>Commencez aujourd'hui.<br>C'est gratuit 14 jours.</h2>
+      <p class="lead">Téléchargez le fichier, ouvrez-le et installez. Si le téléphone demande l'autorisation d'installer des applications, acceptez pour votre navigateur.</p>
+      <div class="cta-row">
+        <a class="btn btn-lg btn-light js-download" href="#" data-missing="Le téléchargement ouvre très bientôt. Écrivez-nous sur WhatsApp.">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg>
+          Télécharger Boutiko <span class="js-version"></span>
+        </a>
+        <a class="btn btn-lg btn-outline-light js-whatsapp" href="#" data-text="Bonjour, je veux essayer Boutiko pour ma boutique.">Une question ? WhatsApp</a>
+      </div>
+      <p class="small js-size">Android 7 ou plus récent.</p>
+    </div>
+    <ol class="install reveal">
+      <li><b>Téléchargez</b> le fichier « boutiko.apk ».</li>
+      <li><b>Ouvrez-le</b> depuis la notification ou le dossier Téléchargements.</li>
+      <li>Si Android bloque : <b>Paramètres → Autoriser cette source</b>, puis revenez.</li>
+      <li>Touchez <b>Installer</b>. Créez votre compte et votre boutique.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="faq" id="faq">
+  <div class="wrap narrow">
+    <p class="eyebrow reveal">Questions fréquentes</p>
+    <h2 class="reveal">Vous vous demandez sûrement…</h2>
+
+    <details class="reveal"><summary>Faut-il internet pour utiliser Boutiko ?</summary>
+      <p>Non. Les ventes, le stock, les crédits et les rapports marchent sans connexion. Internet sert seulement à activer une clé après un paiement, et à vérifier de temps en temps qu'une nouvelle version existe.</p></details>
+
+    <details class="reveal"><summary>Que se passe-t-il si je perds ou change de téléphone ?</summary>
+      <p>Faites régulièrement « Sauvegarder et envoyer » (menu Plus). Vous recevez un fichier .boutiko à garder sur WhatsApp, Google Drive ou une clé USB. Sur le nouveau téléphone, installez Boutiko et touchez « Restaurer » : tout revient. L'app vous rappelle de sauvegarder si vous oubliez.</p></details>
+
+    <details class="reveal"><summary>Mes données sont-elles envoyées quelque part ?</summary>
+      <p>Non. Vos ventes, clients et produits restent dans votre téléphone. Nous ne les voyons pas. Voir la <a href="confidentialite.html">politique de confidentialité</a>.</p></details>
+
+    <details class="reveal"><summary>Comment je paie ? Y a-t-il un prélèvement automatique ?</summary>
+      <p>Vous payez par Mobile Money ou carte sur notre page de paiement sécurisée et vous recevez une clé. Aucun prélèvement automatique : quand l'abonnement approche de sa fin, l'app vous prévient et vous renouvelez si vous voulez. Si vous renouvelez en avance, les jours restants s'ajoutent.</p></details>
+
+    <details class="reveal"><summary>Et si je ne paie pas à la fin de l'essai ?</summary>
+      <p>Les ventes sont mises en pause, mais vos données ne sont pas effacées. Vous pouvez toujours exporter une sauvegarde, et tout redevient accessible dès que vous activez une clé.</p></details>
+
+    <details class="reveal"><summary>Une clé marche sur combien de téléphones ?</summary>
+      <p>Une clé correspond à un téléphone. Pour équiper plusieurs vendeurs, prenez une clé par téléphone, ou écrivez-nous pour un tarif groupé.</p></details>
+
+    <details class="reveal"><summary>Pourquoi l'app n'est pas sur le Play Store ?</summary>
+      <p>Elle y arrivera. En attendant, nous la distribuons directement, ce qui nous permet de garder un prix bas. Le fichier est signé : les mises à jour s'installent par-dessus sans perdre vos données.</p></details>
+
+    <details class="reveal"><summary>J'utilisais déjà Edami. Je perds tout ?</summary>
+      <p>Non. Dans Edami, exportez votre sauvegarde (.json), puis dans Boutiko : Plus → Sauvegarde → « Importer une ancienne sauvegarde ».</p></details>
+  </div>
+</section>
+
+<!-- ============================ CTA FINAL ============================ -->
+<section class="final">
+  <div class="wrap final-in reveal">
+    <img src="img/icon-192.png" alt="" width="72" height="72">
+    <h2>Le cahier, c'est fini.</h2>
+    <p>14 jours pour voir ce que votre boutique gagne vraiment.</p>
+    <a class="btn btn-lg btn-primary" href="#telecharger">Essayer gratuitement</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="brand"><img src="img/icon-192.png" alt="" width="28" height="28"><span>Boutiko</span></div>
+    <nav aria-label="Liens utiles">
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="conditions.html">Conditions</a>
+      <a class="js-whatsapp" href="#" data-text="Bonjour, j'ai une question sur Boutiko.">Support WhatsApp</a>
+    </nav>
+    <p class="small">© <span class="js-year">2026</span> Boutiko</p>
+  </div>
+</footer>
+
+<a class="sticky-cta btn btn-primary" href="#telecharger">Essai gratuit 14 jours</a>
+
+<script src="main.js" defer></script>
+</body>
+</html>
