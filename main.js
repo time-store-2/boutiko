@@ -5,12 +5,12 @@
 // ============================================================================
 const CONFIG = {
   // Numéro WhatsApp du support, format international sans « + » ni espaces.
-  whatsapp: "",
+  whatsapp: "22897813331",
   // Liens d'achat Chariow, un par formule.
   buy: {
-    month: "",
-    quarter: "",
-    year: "",
+    month: "https://gxitgslc.mychariow.market/prd_tkio23mp",
+    quarter: "https://gxitgslc.mychariow.market/prd_yqyrri5o",
+    year: "https://gxitgslc.mychariow.market/prd_3majay1g",
   },
 };
 // Le lien de téléchargement de l'APK est lu dans version.json (champ apk_url),
