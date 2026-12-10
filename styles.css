@@ -1,22 +1,22 @@
-/* Boutiko : landing page. Couleurs reprises de la palette « Orange chaud » de l'app. */
+/* Boutiko : landing page. Couleurs reprises de la palette « Bleu » de l'app. */
 :root {
-  --or: #E8944A;
-  --or-d: #D67A3A;
-  --or-dd: #B9622A;
-  --cream: #FEF5E7;
-  --sand: #F7EDE2;
-  --brown: #4A3A30;
-  --ink: #241A14;
-  --ink-2: #5E5047;
-  --line: #EADFD3;
+  --or: #1F5FD1;
+  --or-d: #1A52B8;
+  --or-dd: #16459A;
+  --cream: #F4F7FE;
+  --sand: #EEF3FD;
+  --brown: #0F3170;
+  --ink: #0E1B33;
+  --ink-2: #4A5875;
+  --line: #DCE7FB;
   --ok: #4A7C59;
   --warn: #D97706;
   --white: #fff;
   --r-sm: 12px;
   --r: 20px;
   --r-lg: 32px;
-  --shadow: 0 1px 2px rgba(36,26,20,.06), 0 12px 32px -12px rgba(36,26,20,.18);
-  --shadow-lg: 0 30px 80px -30px rgba(74,58,48,.45);
+  --shadow: 0 1px 2px rgba(14,27,51,.06), 0 12px 32px -12px rgba(14,27,51,.18);
+  --shadow-lg: 0 30px 80px -30px rgba(15,49,112,.45);
   --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
   --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
@@ -75,7 +75,7 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 /* ---------- Navigation ---------- */
 .nav {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(254,245,231,.82);
+  background: rgba(244,247,254,.82);
   backdrop-filter: saturate(160%) blur(14px);
   -webkit-backdrop-filter: saturate(160%) blur(14px);
   border-bottom: 1px solid transparent;
@@ -94,7 +94,7 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 .hero { position: relative; overflow: hidden; padding-top: clamp(40px, 7vw, 88px); padding-bottom: 0; }
 .hero-glow {
   position: absolute; inset: -20% -10% auto auto; width: 900px; height: 900px; border-radius: 50%;
-  background: radial-gradient(closest-side, rgba(232,148,74,.45), rgba(232,148,74,0));
+  background: radial-gradient(closest-side, rgba(31,95,209,.45), rgba(31,95,209,0));
   filter: blur(10px); pointer-events: none;
 }
 .hero-in { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
@@ -115,8 +115,8 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 
 .hero-visual { position: relative; height: 640px; }
 .phone {
-  position: relative; border-radius: 40px; padding: 10px; background: #1b1411;
-  box-shadow: var(--shadow-lg), inset 0 0 0 2px #3a2d26;
+  position: relative; border-radius: 40px; padding: 10px; background: #0A1426;
+  box-shadow: var(--shadow-lg), inset 0 0 0 2px #0C2858;
   aspect-ratio: 9 / 19.5; overflow: hidden;
 }
 .phone img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 30px; background: var(--sand); }
@@ -159,10 +159,10 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 
 /* ---------- Problème ---------- */
 .pain { background: var(--ink); color: var(--cream); }
-.pain .muted { color: #b9a99d; }
+.pain .muted { color: #98A8C6; }
 .pain-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
-.pain-card { background: #2f241d; border: 1px solid #3d3028; border-radius: var(--r); padding: 28px; }
-.pain-card p { color: #e6d9cc; font-size: 18px; }
+.pain-card { background: #0A2049; border: 1px solid #0D2A60; border-radius: var(--r); padding: 28px; }
+.pain-card p { color: #D5E0F5; font-size: 18px; }
 .emoji { font-size: 34px; display: block; margin-bottom: 14px; }
 .pain-answer { margin-top: 40px; font: 700 clamp(22px, 2.6vw, 30px)/1.25 var(--display); }
 .pain-answer b { color: var(--or); }
@@ -183,11 +183,11 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 .card-xl h3 { font-size: 30px; }
 .card-xl .card-text { flex: 1; padding-bottom: 34px; display: flex; flex-direction: column; gap: 12px; }
 .card-shot { flex: 0 0 46%; align-self: flex-end; }
-.card-shot img { border-radius: 26px 0 0 0; box-shadow: var(--shadow-lg); border: 8px solid #1b1411; border-right: 0; border-bottom: 0; }
+.card-shot img { border-radius: 26px 0 0 0; box-shadow: var(--shadow-lg); border: 8px solid #0A1426; border-right: 0; border-bottom: 0; }
 .card-wide { grid-column: span 2; }
 .card-wide .card-text { display: flex; flex-direction: column; gap: 10px; }
 .card-dark { background: var(--brown); color: var(--cream); border-color: var(--brown); }
-.card-dark p { color: #e2d3c5; }
+.card-dark p { color: #CFDBF2; }
 .card-dark .ic { background: rgba(255,255,255,.1); }
 .offline-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .offline-badges span { font-size: 14px; font-weight: 600; padding: 7px 12px; border-radius: 999px; background: rgba(255,255,255,.12); }
@@ -242,7 +242,7 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 .price span { font-weight: 700; color: var(--ink-2); }
 .per { color: var(--ink-2); font-size: 15px; }
 .plan-hot { background: var(--ink); color: var(--cream); border-color: var(--ink); transform: scale(1.04); box-shadow: var(--shadow-lg); }
-.plan-hot .price span, .plan-hot .per { color: #cdbcae; }
+.plan-hot .price span, .plan-hot .per { color: #B5C4E0; }
 .ribbon {
   position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
   background: var(--or); color: var(--white); font-weight: 700; font-size: 13px;
@@ -255,12 +255,12 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 }
 
 /* ---------- Téléchargement ---------- */
-.download { background: linear-gradient(135deg, #C96F30 0%, #9E4D1C 100%); color: var(--white); }
+.download { background: linear-gradient(135deg, #1C58C4 0%, #0F3170 100%); color: var(--white); }
 .download .lead { color: rgba(255,255,255,.9); margin-top: 18px; }
 .download-in { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
 .download .small { margin-top: 16px; }
 .install {
-  margin: 0; padding: 30px 30px 30px 54px; background: rgba(36,26,20,.18); border-radius: var(--r-lg);
+  margin: 0; padding: 30px 30px 30px 54px; background: rgba(14,27,51,.18); border-radius: var(--r-lg);
   display: grid; gap: 14px; border: 1px solid rgba(255,255,255,.2);
 }
 .install li::marker { font-weight: 800; }
@@ -290,10 +290,10 @@ details a { color: var(--or-dd); }
 .final-in {
   text-align: center; background: var(--ink); color: var(--cream); border-radius: 40px;
   padding: clamp(48px, 8vw, 96px) 24px; display: flex; flex-direction: column; align-items: center; gap: 18px;
-  background-image: radial-gradient(600px 300px at 50% 0%, rgba(232,148,74,.35), transparent);
+  background-image: radial-gradient(600px 300px at 50% 0%, rgba(31,95,209,.35), transparent);
 }
 .final-in img { border-radius: 20px; }
-.final-in p { color: #d8c8ba; font-size: 19px; }
+.final-in p { color: #C3D0E8; font-size: 19px; }
 
 /* ---------- Pied de page ---------- */
 .footer { padding: 40px 0 110px; }
