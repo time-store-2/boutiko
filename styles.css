@@ -328,3 +328,11 @@ details a { color: var(--or-dd); }
   .reveal { opacity: 1; transform: none; transition: none; }
   .marquee-track, .chip { animation: none; }
 }
+
+/* Démo vidéo */
+.demo { padding: clamp(56px, 8vw, 104px) 0; }
+.demo-in { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 72px); align-items: center; }
+.demo-copy p { margin: 16px 0 24px; max-width: 34em; }
+.demo-video { justify-self: center; width: min(320px, 100%); }
+.demo-video video { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 28px; background: #0E1B33; box-shadow: 0 30px 70px rgba(15, 49, 112, .28); display: block; }
+@media (max-width: 860px) { .demo-in { grid-template-columns: 1fr; text-align: center; } .demo-copy p { margin-inline: auto; } }
