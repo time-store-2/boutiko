@@ -1,0 +1,4 @@
+Contact: https://github.com/time-store-2/boutiko/security/advisories/new
+Expires: 2027-12-24T00:00:00.000Z
+Preferred-Languages: fr, en
+Policy: https://github.com/time-store-2/boutiko/blob/main/SECURITY.md
