@@ -1,11 +1,10 @@
 {
-  "version": "1.0.2",
-  "build": 3,
+  "version": "1.0.3",
+  "build": 5,
   "apk_url": "https://github.com/time-store-2/boutiko/releases/latest/download/boutiko.apk",
-  "apk_size_mb": 38,
+  "apk_size_mb": 36,
   "notes": [
-    "Nouvelle icône bleue",
-    "Guide de démarrage en 3 écrans",
-    "Aide et contact WhatsApp depuis l'app"
+    "Essai gratuit de 60 jours",
+    "Numéro de version corrigé dans l'app"
   ]
 }
