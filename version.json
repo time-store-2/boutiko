@@ -1,10 +1,12 @@
 {
-  "version": "1.0.3",
-  "build": 5,
+  "version": "1.0.4",
+  "build": 6,
   "apk_url": "https://github.com/time-store-2/boutiko/releases/latest/download/boutiko.apk",
-  "apk_size_mb": 36,
+  "apk_size_mb": 38,
   "notes": [
-    "Essai gratuit de 60 jours",
-    "Numéro de version corrigé dans l'app"
+    "Sauvegarde en ligne avec Google : retrouvez tout sur un nouveau téléphone",
+    "Commencer sans créer de compte",
+    "Grandes photos des produits",
+    "Mes boutiques : toutes vos boutiques d'un coup d'œil"
   ]
 }
